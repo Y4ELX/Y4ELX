@@ -22,7 +22,24 @@ Right now I'm:
 
 
 
-## Featured Project
+## Featured Projects
+### RuTAMPICO
+
+A public transportation platform designed to simplify urban mobility across **Tampico, Ciudad Madero, and Altamira, Tamaulipas**.
+
+Discover public transportation routes, plan your trips, and find out where to board, transfer, and get off to reach your destination.
+
+<p align="center">
+<a href="https://rutampico.com">
+<img width="500" height="auto" alt="RuTAMPICO web app" src="https://github.com/user-attachments/assets/8a357643-93ad-4ccd-83af-1c4c40b3051f" />
+</a>
+</p>
+
+<p align="center">
+<a href="https://rutampico.com">
+<img src="https://img.shields.io/badge/Explore-RuTAMPICO-F5B700?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+</a>
+</p>
 
 ### Tampiguessr
 
