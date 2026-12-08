@@ -23,42 +23,41 @@ Right now I'm:
 
 
 ## Featured Projects
-### RuTAMPICO
 
-A public transportation platform designed to simplify urban mobility across **Tampico, Ciudad Madero, and Altamira, Tamaulipas**.
-
-Discover public transportation routes, plan your trips, and find out where to board, transfer, and get off to reach your destination.
-
-<p align="center">
-<a href="https://demo.rutampico.com">
-<img width="500" height="auto" alt="RuTAMPICO web app" src="https://github.com/user-attachments/assets/8a357643-93ad-4ccd-83af-1c4c40b3051f" />
-</a>
-</p>
-
-<p align="center">
-<a href="https://demo.rutampico.com">
-<img src="https://img.shields.io/badge/Explore-RuTAMPICO-F5B700?style=for-the-badge&logo=googlemaps&logoColor=white"/>
-</a>
-</p>
-
-### Tampiguessr
-
-A web game inspired by GeoGuessr but focused on **Tampico, Tamaulipas**.
-
-The idea is simple: explore a location and try to guess where you are on the map.
-
-<p align="center">
-
-<a align="center" href="https://tampiguessr.com">
-<img width="500" height="auto" alt="tampiguessr-17a8b web app_" src="https://github.com/user-attachments/assets/5a117027-013f-4140-9343-db95c062c4ce" />
-</a>
-</p>
-
-<p align="center">
-<a align="center" href="https://tampiguessr.com">
-<img src="https://img.shields.io/badge/Play-Tampiguessr-blue?style=for-the-badge&logo=googlechrome"/>
-</a>
-</p>
+<table border="0">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://demo.rutampico.com">
+        <img width="360" alt="RuTAMPICO" src="https://github.com/user-attachments/assets/8a357643-93ad-4ccd-83af-1c4c40b3051f"/>
+      </a>
+      <h2>RuTAMPICO</h2>
+      <p>
+        A public transportation platform designed to simplify urban mobility across <strong>Tampico, Ciudad Madero, and Altamira.</strong>
+      </p>
+      <p>
+        Discover routes, plan trips, and navigate public transportation with ease.
+      </p>
+      <a href="https://demo.rutampico.com">
+        <img src="https://img.shields.io/badge/Explore_Project-F5B700?style=for-the-badge&logo=googlemaps&logoColor=white"/>
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://tampiguessr.com">
+        <img width="360" alt="Tampiguessr" src="https://github.com/user-attachments/assets/5a117027-013f-4140-9343-db95c062c4ce"/>
+      </a>
+      <h2>Tampiguessr</h2>
+      <p>
+        A geography web game inspired by GeoGuessr, focused on exploring <strong>Tampico, Tamaulipas.</strong>
+      </p>
+      <p>
+        Discover locations, explore your surroundings, and guess where you are.
+      </p>
+      <a href="https://tampiguessr.com">
+        <img src="https://img.shields.io/badge/Explore_Project-F04444?style=for-the-badge&logo=googlechrome&logoColor=white"/>
+      </a>
+    </td>
+  </tr>
+</table>
 
 ## Tech I Use
 
